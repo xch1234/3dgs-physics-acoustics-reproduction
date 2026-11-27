@@ -1,4 +1,11 @@
 # Local runtime / downloads / restored artifacts
+_local/
+_publication/
+.edge-qa*/
+_qa_*.png
+.env
+.env.*
+!.env.example
 .conda/
 .artifact-cache/
 __pycache__/
