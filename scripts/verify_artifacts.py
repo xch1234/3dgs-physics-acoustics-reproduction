@@ -16,7 +16,11 @@ from urllib.parse import unquote
 import numpy as np
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from project_layout import project_path, write_report
+
 PROJECTS = ('01_PhysGaussian', '02_PAT', '03_NeuralSound')
 REPOS = ('PhysGaussian', 'ModalSound', 'NeuralSound')
 
@@ -41,7 +45,7 @@ def main():
         result = subprocess.run([str(env_python), '-m', 'pip', 'check'], text=True,
                                 capture_output=True, check=True)
         checks.append(f'PASS：Conda {folder} pip check：{result.stdout.strip()}')
-    ps_entries = [ROOT / 'run_all.ps1', ROOT / 'run_full.ps1']
+    ps_entries = [ROOT / 'scripts/run_all.ps1', ROOT / 'scripts/run_full.ps1']
     for folder in PROJECTS:
         ps_entries.extend((ROOT / folder).glob('*.ps1'))
     for script in ps_entries:
@@ -129,10 +133,10 @@ def main():
         checks.append(f'PASS：{repo_name} 跟踪文件未修改，已生成 {len(manifest["files"])} 项文件哈希记录。')
 
     # This report is created before checking links so it can be a link target.
-    report = ROOT / '交付验证记录.md'
+    report = project_path(ROOT, '交付验证记录.md')
     report.write_text('# 交付文件验证记录\n\n生成时间：' + stamp + '\n\n' +
                       '\n'.join('- ' + c for c in checks) + '\n', encoding='utf-8')
-    docs = [ROOT / name for name in ('README.md', '复现总报告.md', 'REPRODUCTION_PLAN.md',
+    docs = [project_path(ROOT, name) for name in ('README.md', '复现总报告.md', 'REPRODUCTION_PLAN.md',
             'STATUS.md', 'PROGRESS.md', '最终验收报告.md', '复跑与环境说明.md', '扩展产物验证记录.md',
             'reproduction/audit/scope-visual-review.md', 'reproduction/traditional/ACCEPTANCE.md')]+[report]
     for folder in PROJECTS:
@@ -148,7 +152,7 @@ def main():
     with report.open('a', encoding='utf-8') as f:
         f.write(f'- PASS：当前交付说明中 {links} 个本地 Markdown 链接目标存在。\n\n')
         f.write('本检查验证已保存结果的完整性与来源，不重新运行物理/声学求解，不证明完整论文复现。原始数值验收标准与局限见各 docs/REPRODUCTION.md。\n\n')
-        f.write('重跑：`.\\.conda\\acoustics\\python.exe .\\verify_artifacts.py`。每次会刷新文件哈希与此记录；哈希用于标记当前快照，不包含 manifest 自身，也不代替 Git 版本控制。\n')
+        f.write('重跑：`.\\.conda\\acoustics\\python.exe .\\scripts\\verify_artifacts.py`。每次会刷新文件哈希与此记录；哈希用于标记当前快照，不包含 manifest 自身，也不代替 Git 版本控制。\n')
     print('\n'.join(checks))
     print(f'PASS: {links} local documentation links; all saved-artifact checks passed.')
 

@@ -12,7 +12,7 @@
 - [官方网格体素化与模态求解](docs/OFFICIAL_EXAMPLE.md)
 - [BEM 标签核查](docs/BEM_CROSSCHECK.md)
 
-训练入口 `run_neural.ps1 -Task vibration|radiation`，数值/音频入口 `run_numerical.ps1 -Task example|bem|labels|audio`，基础 FEM 为 `run.ps1`。详见根目录 [环境与复跑](../复跑与环境说明.md)。
+训练入口 `run_neural.ps1 -Task vibration|radiation`，数值/音频入口 `run_numerical.ps1 -Task example|bem|labels|audio`，基础 FEM 为 `run.ps1`。详见根目录 [环境与复跑](../docs/guides/复跑与环境说明.md)。
 
 ## 补充实验
 

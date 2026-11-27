@@ -11,7 +11,7 @@
 - [原始图像重建与测试](docs/RECONSTRUCTION.md)
 - [材料检查](docs/MATERIAL_AUDIT.md)
 
-入口 `run_scenes.ps1`、`run_reconstruction.ps1`；基线入口 `run.ps1`、`run_ficus.ps1`。完整环境与命令见根目录 [说明](../复跑与环境说明.md)。
+入口 `run_scenes.ps1`、`run_reconstruction.ps1`；基线入口 `run.ps1`、`run_ficus.ps1`。完整环境与命令见根目录 [说明](../docs/guides/复跑与环境说明.md)。
 
 ## 完成性复核
 

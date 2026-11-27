@@ -10,7 +10,7 @@
 
 实际环境是 WSL Ubuntu1 `/opt/3dgs-runtime/envs/neuralsound` 的独立 Conda，Python 3.9、PyTorch 2.0+cu118、CUDA 11.8、MinkowskiEngine、torch-scatter、Bempp-cl 0.2.4、PyCUDA 2022.2.2。MinkowskiEngine 源码提交 `02fc608bea4c0549b0a7b00ca1bf15dee4a0b228`，在 Linux 磁盘上单任务编译。NumPy 旧别名、整值索引转换、Numba CPU/双精度算子及 CPU Adam 等适配均明确记录，原训练网络不替换为玩具代理。
 
-重跑见 [统一环境与命令](../../复跑与环境说明.md)，各个 run_neural/run_numerical 入口与 code 脚本保存实际参数。训练权重、最佳选择过程、测试误差、随机状态及源文件哈希均可查。早期权重资源核查和 Windows FEM 环境见 [归档记录](BASELINE_REPRODUCTION.md)；其中“尚未训练”只代表早期状态。
+重跑见 [统一环境与命令](../../docs/guides/复跑与环境说明.md)，各个 run_neural/run_numerical 入口与 code 脚本保存实际参数。训练权重、最佳选择过程、测试误差、随机状态及源文件哈希均可查。早期权重资源核查和 Windows FEM 环境见 [归档记录](BASELINE_REPRODUCTION.md)；其中“尚未训练”只代表早期状态。
 
 默认单精度传统求解存在真实精度问题，未删除失败证据；声辐射误差如实报告。未复现完整 ABC 泛化、论文速度、全刚体接触/碰撞系统，也未取得与公开架构匹配的作者预训练权重。
 

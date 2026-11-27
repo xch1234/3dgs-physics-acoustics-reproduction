@@ -1,6 +1,6 @@
 # Conda 环境恢复说明
 
-2026-11-01 更新：下文记录早期 Windows 基础验证环境。完整 PhysGaussian CUDA 渲染、3DGS 训练和 NeuralSound 神经训练已经在独立 WSL Conda 环境运行，当前环境与重跑入口请先看 [统一环境说明](../../复跑与环境说明.md)。这里的 CPU Torch 环境不能用于完整重建训练，也不应覆盖已安装的 Linux 环境。
+2026-11-01 更新：下文记录早期 Windows 基础验证环境。完整 PhysGaussian CUDA 渲染、3DGS 训练和 NeuralSound 神经训练已经在独立 WSL Conda 环境运行，当前环境与重跑入口请先看 [统一环境说明](../../docs/guides/复跑与环境说明.md)。这里的 CPU Torch 环境不能用于完整重建训练，也不应覆盖已安装的 Linux 环境。
 
 当前本机环境已经安装，直接使用项目入口即可。以下用于迁移或重建，不应对现有环境无目的重装。
 

@@ -10,6 +10,10 @@ from scipy.sparse import load_npz
 from verify_scope_extensions import verify as verify_extensions
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from project_layout import project_path, write_report
+
 
 
 def read(rel):
@@ -131,7 +135,7 @@ def main():
     report = dict(time=datetime.now().astimezone().isoformat(), passed=True, checks=checks,
                   note='Artifact verification is separate from paper benchmark replication or learned accuracy.')
     (ROOT / 'reproduction/extended-artifact-audit.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
-    (ROOT / '扩展产物验证记录.md').write_text('# 扩展实验产物验证\n\n'+report['time']+'\n\n'+'\n'.join('- PASS: '+c for c in checks)+'\n\n本检查不把训练完成等同于精度达标；局限及实际误差见各实验文档。\n', encoding='utf-8')
+    write_report(ROOT, '扩展产物验证记录.md', '# 扩展实验产物验证\n\n'+report['time']+'\n\n'+'\n'.join('- PASS: '+c for c in checks)+'\n\n本检查不把训练完成等同于精度达标；局限及实际误差见各实验文档。\n')
     print(json.dumps(report, indent=2))
 
 

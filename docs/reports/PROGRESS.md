@@ -6,8 +6,8 @@
 
 - [最终逐项验收报告](最终验收报告.md)：原计划A0/A1/A2/B0/B1/B2及三篇方法逐项对应证据、负结果与资源边界。
 - [复现总报告](复现总报告.md)：视频、音频、模型与主要指标。
-- [环境与复跑命令](复跑与环境说明.md)：两个Windows、三个Linux Conda环境；分阶段命令及故障恢复。
-- [独立产物检查](扩展产物验证记录.md)、[文件验收](交付验证记录.md)、[本轮视觉检查](reproduction/audit/scope-visual-review.md)。
+- [环境与复跑命令](../guides/复跑与环境说明.md)：两个Windows、三个Linux Conda环境；分阶段命令及故障恢复。
+- [独立产物检查](扩展产物验证记录.md)、[文件验收](交付验证记录.md)、[本轮视觉检查](../../reproduction/audit/scope-visual-review.md)。
 
 ## 本轮完成项
 
@@ -22,7 +22,7 @@
 - [x] 本轮图像检查：各向异性模拟与CDF、三场景四组同状态对照、六页全部24张新FFAT与优化器比较曲线；观察与局限已写文档。
 - [x] 保留原始结果及失败日志；旧2,825项清单与报告快照另存。本轮只使用既有外部Conda和源码别名，新增内容写入项目。
 - [x] 31项扩展数值产物验收通过，工具30688与34568均正常退出0。
-- [x] 12:22最终运行状态快照：无本任务Windows/WSL Python后台作业，无停止进程，GPU 0MiB/0%；见[系统快照](reproduction/audit/final-system-state.json)。
+- [x] 12:22最终运行状态快照：无本任务Windows/WSL Python后台作业，无停止进程，GPU 0MiB/0%；见[系统快照](../../reproduction/audit/final-system-state.json)。
 - [x] 最终文件/语法/链接/哈希检查：工具24262退出0；15个PowerShell、17个shell及Python语法通过，424个文档链接有效，三个上游跟踪文件未改，5,986项文件哈希已记录。日志为reproduction/scope-final-artifact-verification.log。
 
 ## 负结果与未完成的原论文基准
@@ -35,4 +35,4 @@
 
 汇总run_full.ps1只做语法核查；对应各阶段命令已实际运行，未再次从头执行整份汇总脚本。失败、恢复和实际执行过程见[执行记录](继续复现执行记录.md)。
 
-根文档、控制脚本和A1产物另有[收尾哈希索引](reproduction/audit/closeout-files.json)；轻量入口reproduction/verify_closeout.py已实际通过。
+根文档、控制脚本和A1产物另有[收尾哈希索引](../../reproduction/audit/closeout-files.json)；轻量入口reproduction/verify_closeout.py已实际通过。

@@ -12,7 +12,7 @@
 
 必要适配：Taichi 硬编码 8 GiB 申请限至 0.5 GiB；关闭仿真时梯度；旧 Warp CUDA 注释使用 ASCII 源码软链接；增加 WSL libcuda 搜索路径。没有用正交诊断渲染替代最终 SH 结果，没有为成功而缩短完整场景。原 Windows 失败和 Linux 安装失败保留在 logs 中。
 
-当前命令见 [统一环境说明](../../复跑与环境说明.md)。Linux 包清单为 `environment-linux.yml`、`conda-explicit-linux64.txt`、`requirements-linux-lock.txt`；旧 Windows 基线环境也保留。详细早期实验参数和失败诊断见 [归档记录](BASELINE_REPRODUCTION.md)，其中“未编译/未运行原渲染”的描述只适用于当时，现已解决。
+当前命令见 [统一环境说明](../../docs/guides/复跑与环境说明.md)。Linux 包清单为 `environment-linux.yml`、`conda-explicit-linux64.txt`、`requirements-linux-lock.txt`；旧 Windows 基线环境也保留。详细早期实验参数和失败诊断见 [归档记录](BASELINE_REPRODUCTION.md)，其中“未编译/未运行原渲染”的描述只适用于当时，现已解决。
 
 有限值、质量守恒和视频可读是基础审计，不证明论文全部材料的实验准确性或性能。F_trial 在塑性材料中不是最终弹性 F；未把三篇论文连接成同物体的声画物理系统。许可保留于各原代码目录，不以本次运行扩大上游再分发许可。
 

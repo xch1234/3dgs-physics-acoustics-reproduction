@@ -3,6 +3,10 @@ import json
 from datetime import datetime
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from project_layout import project_path, write_report
+
 
 
 def read(rel):return json.loads((ROOT/rel).read_text(encoding='utf-8-sig'))
@@ -83,11 +87,11 @@ def main():
 
 把3DGS变形物体自动变成同一几何/材料/质量的声学FEM对象，统一接触力、振动和声辐射，属于用户后续研究目标，不是三篇任一篇已经提供的一键系统。本次没有用不同物体的图片和声音拼接冒充这一目标已经实现。
 '''
-    (ROOT/'最终验收报告.md').write_text(report,encoding='utf-8')
+    write_report(ROOT, '最终验收报告.md', report)
     (ROOT/'reproduction/audit/final-acceptance.json').write_text(json.dumps(dict(
         generated=stamp,local_feasible_scope_completed=True,full_paper_benchmarks_reproduced=False,
         scene_runs=len(scenes),rendered_frames=sum(r['frames'] for r in scenes),extended_check_count=len(audit['checks']),
-        evidence_report='最终验收报告.md',negative_results_preserved=True),ensure_ascii=False,indent=2),encoding='utf-8')
+        evidence_report='docs/reports/最终验收报告.md',negative_results_preserved=True),ensure_ascii=False,indent=2),encoding='utf-8')
     print('Requirement-by-requirement acceptance report generated:',stamp)
 
 

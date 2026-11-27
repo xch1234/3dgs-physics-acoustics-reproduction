@@ -3,6 +3,10 @@ import json,re
 from datetime import datetime
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from project_layout import project_path, write_report
+
 
 
 def main():
@@ -51,7 +55,7 @@ def main():
                 '既定扩展实验产物已通过独立验证；最终内容见 [复现总报告](复现总报告.md) 与 [验证记录](扩展产物验证记录.md)。').replace(
                 '保存调度、适配和失败记录；其中标明的暂停进程需要按最新记录恢复。',
                 '保存调度、适配和失败记录；早期暂停属于历史调度，最终运行状态见该文末尾。') for line in lines]
-    (ROOT/'STATUS.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+    write_report(ROOT, 'STATUS.md', '\n'.join(lines)+'\n')
 
 
 if __name__=='__main__':main()

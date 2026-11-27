@@ -6,6 +6,16 @@ PhysGaussian / Precomputed Acoustic Transfer (PAT) / NeuralSound，按三篇论�
 
 **最新：2026-11-02 补做了上一轮的 5 项失败 + 6 项未验证。该 11 项现在为 6 通过、1 失败、4 未验证，仍不能称为三篇论文完整复现成功。** 通过只限报告注明的本地修复或执行范围；不能将新增原型当作照片 3DGS—MPM 接触—神经声音完整系统。
 
+## 项目结构
+
+- `docs/`：报告、计划、操作指南、组会资料、阅读资料与历史文档，见[资料导航](docs/README.md)。
+- `scripts/`：统一运行入口。从仓库根目录执行 `scripts/run_all.ps1`、`scripts/run_full.ps1` 或 `scripts/verify_artifacts.py`。
+- `01_PhysGaussian/`、`02_PAT/`、`03_NeuralSound/`：各论文的代码和实验。
+- `reproduction/`、`verification_20261101/`、`remediation_20261101/`：共享脚本与分阶段证据。
+- `tools/`、`sharing/`、`licenses/`：源码及大文件恢复、发布信息与许可。
+
+本轮[目录整理记录](docs/guides/目录整理记录.md)包含移动规则与本地冗余文件清理范围。
+
 ## 队友先看这里
 
 1. 下载 [本轮轻量效果包](https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/download/remediated-2026-11-02/remediation-viewing-demo.zip)，完整解压后用 Edge / Chrome 双击 `本轮查看效果.html`。无需 Conda/CUDA，可看 19 段视频和 24 个 WAV。
@@ -42,6 +52,6 @@ python tools/restore_artifacts.py --manifest sharing/remediation-artifacts.json 
 - [01_PhysGaussian](01_PhysGaussian/README.md)、[02_PAT](02_PAT/README.md)、[03_NeuralSound](03_NeuralSound/README.md)：论文各自的代码与历史资料；本轮修改后的本地包装器和 YAML 已同步。
 - [remediation_20261101](remediation_20261101/README.md)：本轮修复、训练、检查、失败及恢复证据。
 - [2026-11-01 独立验证](verification_20261101/独立验证报告.md)：历史 32 项结论保留，不以新文档改写旧实验。
-- [旧 Release](https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/tag/verified-2026-11-01)、[旧效果页](查看效果.html)、[旧查看与复跑指南](查看与复跑指南.md)：明确作为历史快照。
+- [旧 Release](https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/tag/verified-2026-11-01)、[旧效果页](docs/guides/查看效果.html)、[旧查看与复跑指南](docs/guides/查看与复跑指南.md)：明确作为历史快照。
 
 作者源码按固定提交下载，新增修复位于本地包装器/适配器。Conda 安装目录、缓存、可重新下载的作者数据和模型不上传。来源与许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

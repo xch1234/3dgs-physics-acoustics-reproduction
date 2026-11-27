@@ -5,6 +5,10 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from project_layout import project_path, write_report
+
 
 
 def read(rel):
@@ -12,7 +16,7 @@ def read(rel):
 
 
 def write(rel, text):
-    (ROOT / rel).write_text(text.strip()+'\n', encoding='utf-8')
+    write_report(ROOT, rel, text)
 
 
 def main():
@@ -214,8 +218,7 @@ CPU Adam 若启用，只把优化器状态和更新移至 CPU，保持公开网�
     assert fem['all_checks_passed'] and benchmark['all_checks_passed']
     assert hybrid['execution_completed'] and acoustic['execution_completed']
     def append(rel, content):
-        path = ROOT / rel
-        path.write_text(path.read_text(encoding='utf-8')+'\n'+content.strip()+'\n', encoding='utf-8')
+        write_report(ROOT, rel, content, append=True)
     extra = f'''
 ## 补充完成的原代码实验
 

@@ -7,10 +7,14 @@ from pathlib import Path
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from project_layout import project_path, write_report
+
 
 
 def main():
-    changed_docs = [ROOT / name for name in (
+    changed_docs = [project_path(ROOT, name) for name in (
         'PROGRESS.md', '继续复现执行记录.md', 'reproduction/ACTIVE_HANDOFF.md')]
     links = 0
     for doc in changed_docs:
@@ -27,7 +31,7 @@ def main():
         assert json.loads((ROOT / 'reproduction' / name).read_text())['status'] == 'completed'
     system = json.loads((ROOT / 'reproduction/audit/final-system-state.json').read_text())
     assert system['own_training_and_simulation_finished']
-    files = set(ROOT.glob('*.md')) | set(ROOT.glob('*.ps1')) | set(ROOT.glob('*.py'))
+    files = set(ROOT.glob('*.md')) | set((ROOT / 'docs').rglob('*.md')) | set((ROOT / 'scripts').glob('*.ps1')) | set((ROOT / 'scripts').glob('*.py'))
     for pattern in ('*.py', '*.sh', 'scope-final-*.log'):
         files.update((ROOT / 'reproduction').glob(pattern))
     files.update(changed_docs)
