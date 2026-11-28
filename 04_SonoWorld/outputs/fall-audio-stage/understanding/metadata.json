@@ -1,0 +1,15 @@
+{
+  "backend": "manual_annotation",
+  "gpt_run": false,
+  "objects": [
+    {
+      "label": "waterfall",
+      "grounding_label": "waterfall",
+      "diffusion_prompt": "A waterfall flowing continuously over rocks, rushing and splashing water in a natural outdoor environment.",
+      "source_type": "area",
+      "peak_db": -18.0,
+      "should_generate_audio": true
+    }
+  ],
+  "global_sounds": []
+}

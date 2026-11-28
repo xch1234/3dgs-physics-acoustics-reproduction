@@ -1,0 +1,186 @@
+{
+  "checks": {
+    "centroid_matches_mask_and_depth": true,
+    "finite_observed_source_geometry": true,
+    "no_unseen_geometry_claimed": true,
+    "gaussian_count": true,
+    "artifact_hashes_match": true,
+    "official_spatial_stage_exported_cluster": true,
+    "actual_splats_rendered": true,
+    "correct_scene_source": true,
+    "playback_from_user_gesture": true,
+    "distance_gain_fourfold": true,
+    "near_output_louder": true,
+    "left_ear_dominant_when_source_left": true,
+    "right_ear_dominant_when_source_right": true,
+    "pause": true,
+    "resume": true,
+    "keyboard_moves_viewpoint": true,
+    "reset_camera": true,
+    "no_page_errors": true,
+    "no_failed_requests": true,
+    "runtime_offline": true,
+    "observed_output_below_fullscale": true
+  },
+  "all_passed": true,
+  "initial": {
+    "ready": true,
+    "sourceCount": 1,
+    "binaural": true,
+    "filterCount": 4,
+    "spatialMode": "native-hrtf",
+    "masterVolume": 0.3499999940395355,
+    "routeGains": {
+      "native": 1,
+      "foa": 0
+    },
+    "sampleRate": 48000,
+    "audioState": "running",
+    "baseLatency": 0.01,
+    "outputLatency": 0.056,
+    "fps": 45.498613781151754,
+    "frameTimeP95Ms": 19.365000009536743,
+    "rms": [
+      0.0018582050071480477,
+      0.0016822742450471483
+    ],
+    "peak": 0.008864074945449829,
+    "pose": [
+      0,
+      0,
+      0
+    ],
+    "yaw": 0,
+    "solo": null,
+    "areaMode": true,
+    "renderedSplats": 229476,
+    "sources": [
+      {
+        "label": "waterfall",
+        "position": [
+          -3.08663272857666,
+          -1.1086949110031128,
+          -40.11993408203125
+        ],
+        "points": 678,
+        "gain": 1,
+        "nativeGain": 0.02526080049574375,
+        "foa": {
+          "W": 0.01786208339035511,
+          "X": 0.02507811039686203,
+          "Y": 0.0020102299749851227,
+          "Z": -0.0008949879556894302
+        }
+      }
+    ]
+  },
+  "final": {
+    "ready": true,
+    "sourceCount": 1,
+    "binaural": true,
+    "filterCount": 4,
+    "spatialMode": "native-hrtf",
+    "masterVolume": 0.3499999940395355,
+    "routeGains": {
+      "native": 1,
+      "foa": 0
+    },
+    "sampleRate": 48000,
+    "audioState": "running",
+    "baseLatency": 0.01,
+    "outputLatency": 0.04,
+    "fps": 59.16532517516194,
+    "frameTimeP95Ms": 17.77999997138977,
+    "rms": [
+      0.0018571674936387179,
+      0.0017039089997668284
+    ],
+    "peak": 0.11760494112968445,
+    "pose": [
+      0,
+      0,
+      0
+    ],
+    "yaw": 0,
+    "solo": null,
+    "areaMode": true,
+    "renderedSplats": 229476,
+    "sources": [
+      {
+        "label": "waterfall",
+        "position": [
+          -3.08663272857666,
+          -1.1086949110031128,
+          -40.11993408203125
+        ],
+        "points": 678,
+        "gain": 1,
+        "nativeGain": 0.02526080049574375,
+        "foa": {
+          "W": 0.01786208339035511,
+          "X": 0.02507811039686203,
+          "Y": 0.0020102299749851227,
+          "Z": -0.0008949879556894302
+        }
+      }
+    ]
+  },
+  "measurements": {
+    "far": {
+      "rms": [
+        0.011358570405638934,
+        0.011354375265954723
+      ],
+      "gain": 0.1666666716337204,
+      "position": [
+        -3.08663272857666,
+        -1.1086949110031128,
+        -34.11993408203125
+      ],
+      "yaw": 0
+    },
+    "near": {
+      "rms": [
+        0.04488454828048904,
+        0.04488454828048904
+      ],
+      "gain": 0.6666666865348816,
+      "position": [
+        -3.08663272857666,
+        -1.1086949110031128,
+        -38.61993408203125
+      ],
+      "yaw": 0
+    },
+    "left": {
+      "rms": [
+        0.03552917874898641,
+        0.01593014388173315
+      ],
+      "gain": 0.3333333432674408,
+      "position": [
+        -3.08663272857666,
+        -1.1086949110031128,
+        -37.11993408203125
+      ],
+      "yaw": -1.5707963267948966
+    },
+    "right": {
+      "rms": [
+        0.01564238138946313,
+        0.03552120654537834
+      ],
+      "gain": 0.3333333432674408,
+      "position": [
+        -3.08663272857666,
+        -1.1086949110031128,
+        -37.11993408203125
+      ],
+      "yaw": 1.5707963267948966
+    }
+  },
+  "errors": [],
+  "failed_requests": [],
+  "external_requests": [],
+  "scope": "Local single-view alternative only; not end-to-end official generation or subjective audio evaluation."
+}

@@ -1,0 +1,84 @@
+{
+  "sources": [
+    {
+      "source_id": "source_000",
+      "class_label": "waterfall",
+      "grounding_label": "waterfall",
+      "source_type": "area",
+      "audio": {
+        "path": "audio\\assets\\waterfall-generated.wav",
+        "role": "audio",
+        "media_type": "audio/wav"
+      },
+      "instance_id": "waterfall_0",
+      "prompt_id": null,
+      "centroid": [
+        -3.08663272857666,
+        -1.1086949110031128,
+        -40.11993408203125
+      ],
+      "point_cloud": {
+        "full_points": {
+          "path": "spatial\\point_clouds\\00_points.ply",
+          "role": "spatial_point_cloud",
+          "media_type": "model/ply"
+        },
+        "downsampled_points": {
+          "path": "spatial\\point_clouds\\00_points_down.ply",
+          "role": "spatial_point_cloud_downsampled",
+          "media_type": "model/ply"
+        },
+        "weights": {
+          "path": "spatial\\point_clouds\\00_points_weights.npy",
+          "role": "spatial_point_weights",
+          "media_type": "application/octet-stream"
+        },
+        "num_full_points": 678,
+        "num_downsampled_points": 678,
+        "metadata": {
+          "coordinate_system": "legacy_yzx"
+        }
+      },
+      "peak_db": -18.0,
+      "metadata": {
+        "audio_id": "waterfall_cpu",
+        "candidate_paths": [],
+        "centroid_pano": [
+          -40.11993408203125,
+          -3.08663272857666,
+          -1.1086949110031128
+        ]
+      }
+    }
+  ],
+  "option_groups": [
+    {
+      "group_id": "waterfall_0",
+      "class_label": "waterfall",
+      "instance_id": "waterfall_0",
+      "source_ids": [
+        "source_000"
+      ],
+      "selected_source_id": "source_000",
+      "metadata": {
+        "selection_strategy": "random"
+      }
+    }
+  ],
+  "selected_sources": [
+    "source_000"
+  ],
+  "coordinate_system": "legacy_yzx",
+  "sample_rate": 44100,
+  "backend": "point_cluster_omni",
+  "metadata": {
+    "area_num_points": 1000,
+    "point_num_points": 1,
+    "use_normals": false,
+    "include_background": false,
+    "geometry_inputs": {
+      "depth": "F:\\System\\Desktop\\3DGS\\复现\\04_SonoWorld\\outputs\\fall-local\\visual_scene\\panorama_depth.npy",
+      "points": "F:\\System\\Desktop\\3DGS\\复现\\04_SonoWorld\\outputs\\fall-local\\visual_scene\\points.npy"
+    }
+  }
+}

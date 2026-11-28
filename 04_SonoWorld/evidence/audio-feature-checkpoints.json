@@ -1,0 +1,34 @@
+[
+  {
+    "repo": "apple/DFN5B-CLIP-ViT-H-14-384",
+    "filename": "open_clip_config.json",
+    "revision": "01b771ed0d1395ca5ffdd279897d665ebe00dfd2",
+    "bytes": 735,
+    "sha256": "e043bd1129b97d3afc77eef2e8bfda940af588dabf2cbaacc21e956345402f67",
+    "remote_etag": "56abccffc4875142ac955f96cec904a1bd4434d6"
+  },
+  {
+    "repo": "apple/DFN5B-CLIP-ViT-H-14-384",
+    "filename": "open_clip_pytorch_model.bin",
+    "revision": "01b771ed0d1395ca5ffdd279897d665ebe00dfd2",
+    "bytes": 3947081637,
+    "sha256": "c07a17b547d461c60a3cce5062b26bf8545b13de602c4c59d8490361eb716033",
+    "remote_etag": "c07a17b547d461c60a3cce5062b26bf8545b13de602c4c59d8490361eb716033"
+  },
+  {
+    "repo": "nvidia/bigvgan_v2_44khz_128band_512x",
+    "filename": "config.json",
+    "revision": "95a9d1dcb12906c03edd938d77b9333d6ded7dfb",
+    "bytes": 1403,
+    "sha256": "65b7f487bfaf15256056a75f6667ef5f640214c981922a111927873705ea4ddb",
+    "remote_etag": "624a661dcef98677775b0b16d36dc9adb02a74bd"
+  },
+  {
+    "repo": "nvidia/bigvgan_v2_44khz_128band_512x",
+    "filename": "bigvgan_generator.pt",
+    "revision": "95a9d1dcb12906c03edd938d77b9333d6ded7dfb",
+    "bytes": 489041291,
+    "sha256": "d9fe7ec6bd0b44ed9d66973d5012d8181c1570b01e5c72df51973e241dccd357",
+    "remote_etag": "d9fe7ec6bd0b44ed9d66973d5012d8181c1570b01e5c72df51973e241dccd357"
+  }
+]

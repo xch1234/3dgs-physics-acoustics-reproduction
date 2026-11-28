@@ -1,0 +1,12 @@
+{
+  "backend": "manual_polygon_projection",
+  "instances": [
+    {
+      "instance_id": "waterfall_0",
+      "class_label": "waterfall",
+      "mask": {
+        "path": "segmentation/waterfall-pano.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "reported_complete": true,
+    "panorama_dimensions": true,
+    "mask_dimensions": true,
+    "pano_init.png_hash": true,
+    "inpaint_mask.png_hash": true,
+    "binary_mask": true,
+    "mask_fraction_matches": true,
+    "scope_disclosed": true
+  },
+  "all_passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "video_decoded": true,
+    "video_resolution": true,
+    "video_duration": true,
+    "audio_duration": true,
+    "stereo_audio": true,
+    "audible_samples": true
+  },
+  "all_passed": true,
+  "measurements": {
+    "width": 1440,
+    "height": 900,
+    "decodedFrames": 286,
+    "videoSeconds": 15.92,
+    "audioSeconds": 15.96,
+    "audioChannels": 2,
+    "audioSampleRate": 48000,
+    "rms": [
+      0.018403997110970575,
+      0.024471998139297402
+    ]
+  },
+  "video_sha256": "d0a383a30339e1cdfd884e4857d132a45105677d014dd4922b00c4933918ac9b"
+}

@@ -1,0 +1,22 @@
+{
+  "runtime": {
+    "device": "cpu"
+  },
+  "stages": {
+    "audio_generation": {
+      "num_candidates": 3,
+      "seconds_total": 8.0,
+      "sample_rate": 48000,
+      "model_path": "F:\\System\\Desktop\\3DGS\\\u590d\u73b0\\04_SonoWorld\\.tools\\model-cache\\mmaudio",
+      "model_variant": "large_44k_v2",
+      "steps": 25,
+      "guidance_scale": 7.5,
+      "full_precision": true,
+      "wav_backend": "soundfile"
+    },
+    "spatial_config": {
+      "seed": 20261129,
+      "use_normals": false
+    }
+  }
+}

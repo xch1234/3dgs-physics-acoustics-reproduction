@@ -1,0 +1,30 @@
+{
+  "audio_sha256": "651fbf2b811a0292c8cce206d385671396e770a7cde752f52412828a867769a0",
+  "sample_rate": 44100,
+  "samples": 353280,
+  "duration_seconds": 8.010884353741497,
+  "peak": 1.0,
+  "rms": 0.2652640110425898,
+  "dc_offset": -0.0005865700376765759,
+  "fullscale_samples": 63,
+  "fullscale_fraction": 0.0001783288043478261,
+  "longest_fullscale_run": 2,
+  "quality_note": "Full-scale samples are present; BigVGAN uses tanh output. Raw output is preserved. These checks do not establish subjective audio quality or semantic accuracy.",
+  "browser_playback": {
+    "ended": true,
+    "seconds": 8.010884,
+    "duration": 8.010884,
+    "error": null,
+    "muted": false
+  },
+  "checks": {
+    "provenance_hash_matches": true,
+    "mono_44100": true,
+    "finite": true,
+    "duration": true,
+    "non_silent": true,
+    "browser_played_to_end": true,
+    "browser_no_decode_error": true
+  },
+  "structural_and_playback_checks_passed": true
+}

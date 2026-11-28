@@ -1,0 +1,35 @@
+diff --git a/sonoworld/stages/audio_generation/mmaudio.py b/sonoworld/stages/audio_generation/mmaudio.py
+index f6f07a6..68b526e 100644
+--- a/sonoworld/stages/audio_generation/mmaudio.py
++++ b/sonoworld/stages/audio_generation/mmaudio.py
+@@ -213,7 +213,14 @@ class MMAudioGenerationStage(Stage):
+                 )
+ 
+             audio_path = paths.audio_assets / f"{file_stem}_{candidate_index}.wav"
+-            torchaudio.save(audio_path, audio.cpu(), sample_rate=target_sample_rate)
++            if stage_cfg.get("wav_backend", "torchaudio") == "soundfile":
++                # Local Windows adapter: avoid TorchCodec's unavailable FFmpeg DLLs.
++                # Inference, gain, clamping and resampling above remain unchanged.
++                import soundfile as sf
++                sf.write(str(audio_path), audio.cpu().numpy().T,
++                         target_sample_rate, subtype="PCM_16")
++            else:
++                torchaudio.save(audio_path, audio.cpu(), sample_rate=target_sample_rate)
+             duration_sec = float(audio.shape[-1]) / float(target_sample_rate)
+ 
+             candidates.append(
+diff --git a/sonoworld/stages/outpainting/flux_fill.py b/sonoworld/stages/outpainting/flux_fill.py
+index 1a5cd1c..520f6ed 100644
+--- a/sonoworld/stages/outpainting/flux_fill.py
++++ b/sonoworld/stages/outpainting/flux_fill.py
+@@ -295,7 +295,9 @@ class FluxOutpaintingStage(Stage):
+         roll = gravity.roll.item() if hasattr(gravity, "roll") else 0.0
+ 
+         with torch.inference_mode():
+-            predictions = depth_model.infer(image_tensor)
++            # CPU FP16 kernels are slow on the local laptop; retain full
++            # precision there, with the same model, image and token count.
++            predictions = depth_model.infer(image_tensor, use_fp16=str(device).startswith("cuda"))
+ 
+         intrinsics = predictions["intrinsics"]
+         fx = intrinsics[0, 0].item()

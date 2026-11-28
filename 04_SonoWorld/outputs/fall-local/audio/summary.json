@@ -1,0 +1,18 @@
+{
+  "backend": "existing_real_mmaudio_probe",
+  "sample_rate": 44100,
+  "prompt_origin": "Manual waterfall description, not GPT scene understanding",
+  "items": [
+    {
+      "audio_id": "waterfall_cpu",
+      "instance_id": "waterfall_0",
+      "class_label": "waterfall",
+      "grounding_label": "waterfall",
+      "source_type": "area",
+      "primary": {
+        "path": "audio/assets/waterfall-generated.wav"
+      },
+      "peak_db": -18.0
+    }
+  ]
+}

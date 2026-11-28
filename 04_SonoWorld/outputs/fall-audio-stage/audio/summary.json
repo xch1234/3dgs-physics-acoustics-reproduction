@@ -1,0 +1,78 @@
+{
+  "items": [
+    {
+      "audio_id": "audio_00_waterfall_waterfall_0",
+      "class_label": "waterfall",
+      "grounding_label": "waterfall",
+      "diffusion_prompt": "A waterfall flowing continuously over rocks, rushing and splashing water in a natural outdoor environment.",
+      "source_type": "area",
+      "peak_db": -18.0,
+      "primary": {
+        "path": "audio\\assets\\0_waterfall_waterfall_0_0.wav",
+        "role": "audio",
+        "media_type": "audio/wav"
+      },
+      "candidates": [
+        {
+          "path": {
+            "path": "audio\\assets\\0_waterfall_waterfall_0_0.wav",
+            "role": "audio",
+            "media_type": "audio/wav"
+          },
+          "candidate_index": 0,
+          "sample_rate": 48000,
+          "duration_sec": 8.010895833333333,
+          "metadata": {
+            "model_sample_rate": 44100
+          }
+        },
+        {
+          "path": {
+            "path": "audio\\assets\\0_waterfall_waterfall_0_1.wav",
+            "role": "audio",
+            "media_type": "audio/wav"
+          },
+          "candidate_index": 1,
+          "sample_rate": 48000,
+          "duration_sec": 8.010895833333333,
+          "metadata": {
+            "model_sample_rate": 44100
+          }
+        },
+        {
+          "path": {
+            "path": "audio\\assets\\0_waterfall_waterfall_0_2.wav",
+            "role": "audio",
+            "media_type": "audio/wav"
+          },
+          "candidate_index": 2,
+          "sample_rate": 48000,
+          "duration_sec": 8.010895833333333,
+          "metadata": {
+            "model_sample_rate": 44100
+          }
+        }
+      ],
+      "prompt_id": 0,
+      "instance_id": "waterfall_0",
+      "negative_prompt": "Low quality.",
+      "backend": "mmaudio",
+      "model": "large_44k_v2",
+      "metadata": {
+        "duration_requested_sec": 8.0,
+        "apply_peak_gain": true,
+        "source": "objects",
+        "instance_index": 0
+      }
+    }
+  ],
+  "sample_rate": 48000,
+  "default_duration_sec": 8.0,
+  "backend": "mmaudio",
+  "model": "large_44k_v2",
+  "metadata": {
+    "num_candidates": 3,
+    "model_sample_rate": 44100,
+    "apply_peak_gain": true
+  }
+}

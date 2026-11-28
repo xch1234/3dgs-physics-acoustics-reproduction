@@ -1,0 +1,24 @@
+{
+  "scope": "Official audio stage on manual local inputs. Candidate 1 is the upstream primary; alternatives are offered for listening, not automatic quality ranking.",
+  "exports": [
+    {
+      "candidate": 0,
+      "audio_sha256": "1b5abf7804143b9de63a19f88719119e0a9664547160efae4d517286baa91d7b",
+      "app_scene": "local-scenes/fall-audio-0",
+      "audio_path": "0_waterfall_waterfall_0_0.wav"
+    },
+    {
+      "candidate": 1,
+      "audio_sha256": "853c5734dd4c7add5800e85ecde0e4e7bc0ed995a2d5e4ff0301e0329dc61a25",
+      "app_scene": "local-scenes/fall-audio-1",
+      "audio_path": "0_waterfall_waterfall_0_1.wav"
+    },
+    {
+      "candidate": 2,
+      "audio_sha256": "816edc56f94589f560b6a78fe4cabc06e3e7c9743ef164a509f7be85ee87d77e",
+      "app_scene": "local-scenes/fall-audio-2",
+      "audio_path": "0_waterfall_waterfall_0_2.wav"
+    }
+  ],
+  "page_sha256": "bd6a626a339a757df6b68ae9a5128fb7ac08a5ae0f1351dbb97065a8b07a0db0"
+}

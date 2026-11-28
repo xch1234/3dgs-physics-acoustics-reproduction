@@ -1,0 +1,17 @@
+[
+  {
+    "class_label": "waterfall",
+    "audio_path": "audio\\assets\\0_waterfall_waterfall_0_0.wav",
+    "source_type": "area",
+    "peak_db": -18.0,
+    "centroid": [
+      -3.08663272857666,
+      -1.1086949110031128,
+      -40.11993408203125
+    ],
+    "pcd": "spatial\\point_clouds\\00_points_down.ply",
+    "pcd_points_down": "spatial\\point_clouds\\00_points_down.ply",
+    "pcd_points": "spatial\\point_clouds\\00_points.ply",
+    "pcd_weights": "spatial\\point_clouds\\00_points_weights.npy"
+  }
+]

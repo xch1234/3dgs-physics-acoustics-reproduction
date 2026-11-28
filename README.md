@@ -1,5 +1,7 @@
 # 3DGS 物理与声音复现实验
 
+**2026-11-28 SonoWorld 更新：**[部分复现进展](04_SonoWorld/README.md) · [下载与运行](04_SonoWorld/docs/GITHUB.md) · [离线演示包](https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/tag/sonoworld-partial-2026-11-28)。包含三个本机生成音频候选、官方音频/空间配置阶段执行和 RTX 2050 预处理实测；完整六阶段尚未完成。
+
 PhysGaussian / Precomputed Acoustic Transfer (PAT) / NeuralSound，按三篇论文分目录。
 
 **资料整理（2026-11-28）：**新增[统一资料导航](docs/README.md)、[组会演示指南](docs/meeting/组会讲解与演示指南.md)和[现场问答](docs/meeting/组会课题对齐与现场问答.md)，补齐 PAT / NeuralSound 测试图、图解与生成脚本。此次仅整理发布，实验结论未改变。

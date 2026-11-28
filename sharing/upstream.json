@@ -28,5 +28,15 @@
     "path": "reproduction/vendor/NeuralSound",
     "url": "https://github.com/hellojxt/NeuralSound.git",
     "commit": "b18e81b1e3dba7e963b09a7d9a45b584707d805f"
+  },
+  {
+    "path": "04_SonoWorld/code/MoGe",
+    "url": "https://github.com/microsoft/MoGe.git",
+    "commit": "b942f00bdc2a2a23ebb474fbe034d487e6dcceec"
+  },
+  {
+    "path": "04_SonoWorld/code/MMAudio",
+    "url": "https://github.com/hkchengrex/MMAudio.git",
+    "commit": "974010a026c731054592d8f777218bd9d85a6c24"
   }
 ]

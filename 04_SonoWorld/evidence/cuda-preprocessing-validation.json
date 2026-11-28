@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "complete": true,
+    "cuda": true,
+    "dimensions": true,
+    "binary_mask": true,
+    "unknown_fraction": true,
+    "hashes": true,
+    "memory_within_4gib": true
+  },
+  "all_passed": true,
+  "scope": "Official GPU preprocessing only, not panorama completion"
+}

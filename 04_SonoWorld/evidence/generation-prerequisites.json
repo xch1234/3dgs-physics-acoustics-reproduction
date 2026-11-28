@@ -1,0 +1,52 @@
+{
+  "timestamp_utc": "2026-11-28T09:41:59.645094+00:00",
+  "full_generation_complete": false,
+  "six_official_generation_stages": [
+    "outpainting",
+    "understanding",
+    "visual_scene",
+    "segmentation",
+    "audio_generation",
+    "spatial_config"
+  ],
+  "runtime": {
+    "torch": "2.11.0+cpu",
+    "cuda_available": false,
+    "wsl_exit_code": 4294967295,
+    "wsl_diagnostic": "由于未安装所需的特性，无法启动操作。 \r\n错误代码: Wsl/Service/CreateInstance/CreateVm/HCS/HCS_E_SERVICE_NOT_AVAILABLE"
+  },
+  "dependencies": {
+    "geocalib": true,
+    "moge": true,
+    "diffusers": false,
+    "sam3": false,
+    "mmaudio": true,
+    "gsplat": false,
+    "soundfile": true,
+    "plyfile": true
+  },
+  "model_access": {
+    "black-forest-labs/FLUX.1-Fill-dev": {
+      "unauthenticated_http_status": 401
+    },
+    "facebook/sam3": {
+      "unauthenticated_http_status": 401
+    }
+  },
+  "credentials_present": {
+    "OPENAI_API_KEY": false,
+    "HF_TOKEN": false,
+    "HUGGING_FACE_HUB_TOKEN": false
+  },
+  "default_visual_backend": {
+    "name": "Marble",
+    "mode": "manual",
+    "requires_returned_asset": "visual_scene/representation/marble/gaussian.ply"
+  },
+  "evidence_paths": [
+    "code/sonoworld/generate.py",
+    "code/sonoworld/configs/default.yaml",
+    "code/sonoworld/sonoworld/stages/visual_scene/marble.py"
+  ],
+  "scope": "Browser demo checks do not establish any of the six generation stages as complete."
+}

@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "started_utc": "2026-11-28T10:17:54.829059+00:00",
+  "device": "cpu",
+  "torch": "2.11.0+cpu",
+  "torchaudio": "2.11.0+cpu",
+  "seed": 20261129,
+  "official_six_stage_complete": false,
+  "scope": "Official stages 5 and 6 executed on manual description/mask and local MoGe geometry; stages 1-4 are not reproduced.",
+  "io_adaptation": "soundfile PCM_16 WAV writer; inference, gain, clamp and torchaudio resample unchanged",
+  "inputs_sha256": {
+    "understanding\\metadata.json": "0ce8f0056775a89d338e5158f0eed46d72c4f675a3e5729446138dfa26d92bbf",
+    "segmentation\\summary.json": "4736accbaf4ecea192e4489a3dbd698475d9b477af3ab9782510b2730158fe22",
+    "segmentation\\waterfall-pano.png": "1ea21e4f536b29e9497bf51c2ca24e7ccd4ae80899d328d341592a6fbac56650",
+    "visual_scene\\points.npy": "839d4f4acccf139bc57cd60da739067c213c4dba1fe9826d7e60571e1326b3c8",
+    "visual_scene\\panorama_depth.npy": "aa121c803e370f01311ec13208ad9654c2bf603e3171fae80c37bda0fcc1e0e0"
+  },
+  "audio_stage_status": "done",
+  "audio_stage_seconds": 878.375,
+  "candidates": [
+    {
+      "path": "audio\\assets\\0_waterfall_waterfall_0_0.wav",
+      "sha256": "1b5abf7804143b9de63a19f88719119e0a9664547160efae4d517286baa91d7b",
+      "sample_rate": 48000,
+      "duration": 8.010895833333333,
+      "rms": 0.02151302401599921,
+      "peak": 0.12652587890625,
+      "finite": true
+    },
+    {
+      "path": "audio\\assets\\0_waterfall_waterfall_0_1.wav",
+      "sha256": "853c5734dd4c7add5800e85ecde0e4e7bc0ed995a2d5e4ff0301e0329dc61a25",
+      "sample_rate": 48000,
+      "duration": 8.010895833333333,
+      "rms": 0.02903277865938874,
+      "peak": 0.129058837890625,
+      "finite": true
+    },
+    {
+      "path": "audio\\assets\\0_waterfall_waterfall_0_2.wav",
+      "sha256": "816edc56f94589f560b6a78fe4cabc06e3e7c9743ef164a509f7be85ee87d77e",
+      "sample_rate": 48000,
+      "duration": 8.010895833333333,
+      "rms": 0.024200856405645028,
+      "peak": 0.13568115234375,
+      "finite": true
+    }
+  ],
+  "checks": {
+    "three_distinct_candidates": true,
+    "all_48000_hz": true,
+    "eight_seconds": true,
+    "finite_non_silent": true,
+    "peak_gain_applied": true,
+    "audio_stage_done": true,
+    "spatial_stage_done": true,
+    "one_bound_source": true
+  },
+  "spatial_stage": {
+    "backend": "point_cluster_omni",
+    "num_sources": 1,
+    "num_option_groups": 1,
+    "num_selected_sources": 1
+  },
+  "elapsed_seconds": 882.0
+}

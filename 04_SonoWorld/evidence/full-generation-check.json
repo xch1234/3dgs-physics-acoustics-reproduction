@@ -1,0 +1,38 @@
+{
+  "scene": "F:\\System\\Desktop\\3DGS\\\u590d\u73b0\\04_SonoWorld\\outputs\\fall-single-image",
+  "manifest_present": false,
+  "stages": {
+    "outpainting": {
+      "status": "missing",
+      "outputs": {},
+      "record_and_outputs_present": false
+    },
+    "understanding": {
+      "status": "missing",
+      "outputs": {},
+      "record_and_outputs_present": false
+    },
+    "visual_scene": {
+      "status": "missing",
+      "outputs": {},
+      "record_and_outputs_present": false
+    },
+    "segmentation": {
+      "status": "missing",
+      "outputs": {},
+      "record_and_outputs_present": false
+    },
+    "audio_generation": {
+      "status": "missing",
+      "outputs": {},
+      "record_and_outputs_present": false
+    },
+    "spatial_config": {
+      "status": "missing",
+      "outputs": {},
+      "record_and_outputs_present": false
+    }
+  },
+  "structural_complete": false,
+  "scope": "Necessary structural checks only. Output provenance, rendering, listening and paper metrics require separate validation."
+}

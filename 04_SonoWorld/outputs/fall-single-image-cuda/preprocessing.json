@@ -1,0 +1,28 @@
+{
+  "started_utc": "2026-11-28T10:41:29.567981+00:00",
+  "input": "code\\sonoworld\\test-inputs\\fall.jpg",
+  "input_sha256": "8d811b438b9a2a3bfe338bccf589f6c0be56d7a8d803515f86570a6616d57c6c",
+  "device": "cuda",
+  "moge_precision": "mixed_float16",
+  "torch": "2.11.0+cu128",
+  "status": "complete",
+  "scope": "Official image calibration and spherical projection only; FLUX inference is not run.",
+  "moge_commit": "b942f00bdc2a2a23ebb474fbe034d487e6dcceec",
+  "calibration": {
+    "fov_x_deg": 83.86192154016076,
+    "elevation_deg": 8.171855181509404,
+    "roll_deg": 0.95475425787053
+  },
+  "panorama_size": [
+    2048,
+    1024
+  ],
+  "unknown_fraction": 0.9234776496887207,
+  "output_sha256": {
+    "pano_init.png": "8442b13c642fb549859f147163b1148c27cebc60bc3787db997c37ba607ecba0",
+    "inpaint_mask.png": "3f0b2cc9a4a66725a0f80defef175f68730891b3d6048e56418419db7a8eb068"
+  },
+  "peak_allocated_bytes": 2568578048,
+  "peak_reserved_bytes": 2971664384,
+  "elapsed_seconds": 28.98399999999674
+}

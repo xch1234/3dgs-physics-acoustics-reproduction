@@ -1,0 +1,12 @@
+{
+  "model": "GeoCalib",
+  "input": "fall.jpg",
+  "input_size": [
+    1216,
+    832
+  ],
+  "pitch_degrees": 8.166021347045898,
+  "roll_degrees": 0.8911890387535095,
+  "elapsed_seconds": 3.922000000020489,
+  "scope": "Learned camera orientation only; not completed FLUX outpainting"
+}

@@ -1,0 +1,198 @@
+{
+  "checks": {
+    "page_matches_export": true,
+    "candidate_0_correct_audio_requested": true,
+    "candidate_0_rendered": true,
+    "candidate_0_audible_output": true,
+    "candidate_1_correct_audio_requested": true,
+    "candidate_1_rendered": true,
+    "candidate_1_audible_output": true,
+    "candidate_2_correct_audio_requested": true,
+    "candidate_2_rendered": true,
+    "candidate_2_audible_output": true,
+    "near_louder": true,
+    "left_ear_dominant": true,
+    "right_ear_dominant": true,
+    "no_errors": true,
+    "no_failed_requests": true,
+    "offline": true
+  },
+  "all_passed": true,
+  "snapshots": [
+    {
+      "ready": true,
+      "sourceCount": 1,
+      "binaural": true,
+      "filterCount": 4,
+      "spatialMode": "native-hrtf",
+      "masterVolume": 0.3499999940395355,
+      "routeGains": {
+        "native": 1,
+        "foa": 0
+      },
+      "sampleRate": 48000,
+      "audioState": "running",
+      "baseLatency": 0.01,
+      "outputLatency": 0.04,
+      "fps": 33.44761267650724,
+      "frameTimeP95Ms": 30.025000035762787,
+      "rms": [
+        0.00014375378981799832,
+        0.0001341250794126817
+      ],
+      "peak": 0.0008859123336151242,
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "solo": null,
+      "areaMode": true,
+      "renderedSplats": 229476,
+      "sources": [
+        {
+          "label": "waterfall",
+          "position": [
+            -3.08663272857666,
+            -1.1086949110031128,
+            -40.11993408203125
+          ],
+          "points": 678,
+          "gain": 1,
+          "nativeGain": 0.02526080049574375,
+          "foa": {
+            "W": 0.01786208339035511,
+            "X": 0.02507811039686203,
+            "Y": 0.0020102299749851227,
+            "Z": -0.0008949879556894302
+          }
+        }
+      ]
+    },
+    {
+      "ready": true,
+      "sourceCount": 1,
+      "binaural": true,
+      "filterCount": 4,
+      "spatialMode": "native-hrtf",
+      "masterVolume": 0.3499999940395355,
+      "routeGains": {
+        "native": 1,
+        "foa": 0
+      },
+      "sampleRate": 48000,
+      "audioState": "running",
+      "baseLatency": 0.01,
+      "outputLatency": 0.04,
+      "fps": 29.052906596995424,
+      "frameTimeP95Ms": 104.2049999833107,
+      "rms": [
+        0.00023633922707736452,
+        0.00022062789243978314
+      ],
+      "peak": 0.00102398288436234,
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "solo": null,
+      "areaMode": true,
+      "renderedSplats": 229476,
+      "sources": [
+        {
+          "label": "waterfall",
+          "position": [
+            -3.08663272857666,
+            -1.1086949110031128,
+            -40.11993408203125
+          ],
+          "points": 678,
+          "gain": 1,
+          "nativeGain": 0.02526080049574375,
+          "foa": {
+            "W": 0.01786208339035511,
+            "X": 0.02507811039686203,
+            "Y": 0.0020102299749851227,
+            "Z": -0.0008949879556894302
+          }
+        }
+      ]
+    },
+    {
+      "ready": true,
+      "sourceCount": 1,
+      "binaural": true,
+      "filterCount": 4,
+      "spatialMode": "native-hrtf",
+      "masterVolume": 0.3499999940395355,
+      "routeGains": {
+        "native": 1,
+        "foa": 0
+      },
+      "sampleRate": 48000,
+      "audioState": "running",
+      "baseLatency": 0.01,
+      "outputLatency": 0.048,
+      "fps": 29.28980643453765,
+      "frameTimeP95Ms": 106,
+      "rms": [
+        0.00015675138292421879,
+        0.00013868314365691984
+      ],
+      "peak": 0.00102398288436234,
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "solo": null,
+      "areaMode": true,
+      "renderedSplats": 229476,
+      "sources": [
+        {
+          "label": "waterfall",
+          "position": [
+            -3.08663272857666,
+            -1.1086949110031128,
+            -40.11993408203125
+          ],
+          "points": 678,
+          "gain": 1,
+          "nativeGain": 0.02526080049574375,
+          "foa": {
+            "W": 0.01786208339035511,
+            "X": 0.02507811039686203,
+            "Y": 0.0020102299749851227,
+            "Z": -0.0008949879556894302
+          }
+        }
+      ]
+    }
+  ],
+  "measurements": {
+    "far": [
+      0.0009738201857822599,
+      0.0009738201857822599
+    ],
+    "near": [
+      0.0037341630867165653,
+      0.0037341630867165653
+    ],
+    "left": [
+      0.002767234741597139,
+      0.0009864536346437826
+    ],
+    "right": [
+      0.0010271518867431262,
+      0.0028809212339256014
+    ]
+  },
+  "errors": [],
+  "failed": [],
+  "external": [],
+  "scope": "Actual candidate loading and rendered audio; no subjective quality ranking or full-pipeline claim."
+}

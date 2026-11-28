@@ -1,0 +1,216 @@
+{
+  "upstream_commit": "83e8ae8b738fb0a2d56d8cf15fe814c632adedcf",
+  "source_count": 13,
+  "assets": [
+    {
+      "path": "code/official_demo.html",
+      "url": "https://humathe.github.io/sonoworld/demo.html",
+      "bytes": 65606,
+      "sha256": "4276eff8d9088a5b1f4c336ab9d2122a43a9da091add4cee545c5c523d1b3227"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/choice.json",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/choice.json",
+      "bytes": 3561,
+      "sha256": "d6d30f268f8fecc86427aba6cc05328746f26c6db74cbcfec0094a33fc6b2416"
+    },
+    {
+      "path": "app/HRIRs_FOA/FOA_W.wav",
+      "url": "https://humathe.github.io/sonoworld/HRIRs_FOA/FOA_W.wav",
+      "bytes": 1068,
+      "sha256": "4f2a731d3632cbb0ea28e507638d4740ddfe1aa94d22302be7a2b5a5395dc778"
+    },
+    {
+      "path": "app/HRIRs_FOA/FOA_X.wav",
+      "url": "https://humathe.github.io/sonoworld/HRIRs_FOA/FOA_X.wav",
+      "bytes": 1068,
+      "sha256": "57d23d6d9ff917e16b769876d7b57a466e1c73b2f62a6f1431bb1f8e2cd8205d"
+    },
+    {
+      "path": "app/HRIRs_FOA/FOA_Y.wav",
+      "url": "https://humathe.github.io/sonoworld/HRIRs_FOA/FOA_Y.wav",
+      "bytes": 1068,
+      "sha256": "0b70ec94c0eba6d4a810a289a25a6ce54c3f1e64af0806baabb78361812d5d76"
+    },
+    {
+      "path": "app/HRIRs_FOA/FOA_Z.wav",
+      "url": "https://humathe.github.io/sonoworld/HRIRs_FOA/FOA_Z.wav",
+      "bytes": 1068,
+      "sha256": "6a13c15aa326429d3ea5a7808a36196c25c363677574406d8490509aa09c65f0"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/3d/gaussian.compressed.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/3d/gaussian.compressed.ply",
+      "bytes": 32563196,
+      "sha256": "b072d87e78f89343d5d66096034d0d28445d1cddf82ff6435e5453e1bfac5a9f"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/0_fountain_0_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/0_fountain_0_0.wav",
+      "bytes": 706604,
+      "sha256": "8ca0af161a16389a329436e984f2a4b54f7ae43b2177fa6c0543954d7fcd3cb6"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/1_trees_1_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/1_trees_1_0.wav",
+      "bytes": 706604,
+      "sha256": "b7a72c842da2f4770fa7d8129ff505e15ac84ba74ea8a4059cf24e98cc3d0d1b"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/1_trees_4_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/1_trees_4_0.wav",
+      "bytes": 706604,
+      "sha256": "b03d86107cb3bca4cb86e3a282f7f559a9671cda34dc21a8f07e213c387be158"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/1_trees_5_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/1_trees_5_0.wav",
+      "bytes": 706604,
+      "sha256": "5003ca78ad1320fece771376b2c5c80bba9d1117b405072061f0bfd127e041a6"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/1_trees_7_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/1_trees_7_0.wav",
+      "bytes": 706604,
+      "sha256": "edbc9a3895a2a0c8edd09b60e3cd375be549b2589e56c7df0be33961812dd82d"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/2_car_0_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/2_car_0_0.wav",
+      "bytes": 706604,
+      "sha256": "27ccd490cb577e0164d767a4c63f1b72099e11fc8d67b57ca67c1ec7ec224b40"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/2_car_1_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/2_car_1_0.wav",
+      "bytes": 706604,
+      "sha256": "5b4180111a6233bc48424dbc34be0562db2603abd7623f8d7f7c5e8e3687311a"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/3_trees_0_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/3_trees_0_0.wav",
+      "bytes": 706604,
+      "sha256": "4638b134f65d9e32e8cc4f06ddf8326887ce6128dc625e3d002f275c69e7ac21"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/3_trees_2_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/3_trees_2_0.wav",
+      "bytes": 706604,
+      "sha256": "11d9314526c163377255ef30d7df97ab6f037132d5fd52ecd3a3079c9e2c33c5"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/3_trees_3_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/3_trees_3_0.wav",
+      "bytes": 706604,
+      "sha256": "91fbdbefd67c767a57dc005e1aeaf771984f88b5b58715133f3302c9a03cc6b6"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/3_trees_6_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/3_trees_6_0.wav",
+      "bytes": 706604,
+      "sha256": "407ec09606b5d78b13fcfa9005fe98ddbde42320fcf599954327a825b3705f6e"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/4_road_0_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/4_road_0_0.wav",
+      "bytes": 706604,
+      "sha256": "cec05cf692972d5a4d1fde963e89b3dfd14ff57d839f4579d93f1e0c63134503"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/4_road_1_0.wav",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/audio/4_road_1_0.wav",
+      "bytes": 706604,
+      "sha256": "80a89b6ead9c58f2b625219cf73630012c685081b45f11ccee5bfce3d2de8c75"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/00_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/00_points_down.ply",
+      "bytes": 12214,
+      "sha256": "e06b3814e0eca2baa17bbcbc87241a00884fc636b1dbb1beedb21cf17ef494f0"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/02_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/02_points_down.ply",
+      "bytes": 223,
+      "sha256": "f0a056bc89e002b04b934696a33a1a9d3cbef555d5ecbf56b58d1245f46fee47"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/05_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/05_points_down.ply",
+      "bytes": 223,
+      "sha256": "dbe6422086692a4fc62af0f4961b82d10da9aa08b606d3fe9fb7961df7e4ac8a"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/06_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/06_points_down.ply",
+      "bytes": 223,
+      "sha256": "f18c534f7a57d7f2a767a1a5abaf7af779ff307e73b3f42f41bf4a72376f0c7b"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/08_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/08_points_down.ply",
+      "bytes": 223,
+      "sha256": "7ed2423aa34eb22274b2abcb0c2252c0bd9d349eb7096243e564b38164f60147"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/09_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/09_points_down.ply",
+      "bytes": 223,
+      "sha256": "a96a2cca806ddc667a004569b6ca258cb4917a9e46008b388b89ab9811078406"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/10_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/10_points_down.ply",
+      "bytes": 223,
+      "sha256": "d011aa1f3ea4dd90e1c88fbcb807f6cb7524780074d30212ceae067fa25be70b"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/11_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/11_points_down.ply",
+      "bytes": 12214,
+      "sha256": "7dadcd67b045ed61cdb19e6f525d959cf19fa5903ecd6b98436b9d6c9552a66b"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/13_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/13_points_down.ply",
+      "bytes": 12214,
+      "sha256": "499028fd74f6f0ba864ec097226515314c5bd2726af2556432c79e734e2a5b6c"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/14_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/14_points_down.ply",
+      "bytes": 12214,
+      "sha256": "d16e33d43207ae694e8edf5212ff8037fd31749921d0bd61ca0918bb7d65c592"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/17_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/17_points_down.ply",
+      "bytes": 12214,
+      "sha256": "bdaa76e1ce8ba8379ab636820a3a58601dbc4c7040863734cebc6b37bacdba2a"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/19_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/19_points_down.ply",
+      "bytes": 12214,
+      "sha256": "751a5f8837a9274f6ad5281389bb6673c8390ab0b499b2a59e481c7734b242e1"
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/20_points_down.ply",
+      "url": "https://humathe.github.io/sonoworld/real_scenes_eval/fountain-multi/render_cfg/20_points_down.ply",
+      "bytes": 12214,
+      "sha256": "db8521fce790f72d105fcb5c8d1eb6a331c8e4b54aac4c563a4513b4bb90722a"
+    },
+    {
+      "package": "three",
+      "url": "https://registry.npmjs.org/three/-/three-0.165.0.tgz",
+      "bytes": 5898586,
+      "sha256": "fbe58b074968955ac2089b0cd70acd7dd9f3992e137760cb56541c2dbeae9952"
+    },
+    {
+      "package": "gaussian-splats-3d",
+      "url": "https://registry.npmjs.org/@mkkellogg/gaussian-splats-3d/-/gaussian-splats-3d-0.4.7.tgz",
+      "bytes": 564037,
+      "sha256": "d3e6de1da3dcbfba3a69fa4445477f707e897f4cf2ed2bcfa04c39b7b41c850c"
+    }
+  ]
+}

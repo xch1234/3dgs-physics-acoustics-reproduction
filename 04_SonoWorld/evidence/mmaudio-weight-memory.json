@@ -1,0 +1,23 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": "mmaudio_large_44k_v2.pth",
+      "tensor_elements": 1030576056,
+      "fp32_bytes": 4122304224,
+      "fp16_bytes": 2061152112
+    },
+    {
+      "checkpoint": "v1-44.pth",
+      "tensor_elements": 305479938,
+      "fp32_bytes": 1221919752,
+      "fp16_bytes": 610959876
+    },
+    {
+      "checkpoint": "synchformer_state_dict.pth",
+      "tensor_elements": 237460245,
+      "fp32_bytes": 949840980,
+      "fp16_bytes": 474920490
+    }
+  ],
+  "scope": "Checkpoint tensor sizes only, not measured runtime VRAM. Excludes CLIP and BigVGAN and activation memory."
+}

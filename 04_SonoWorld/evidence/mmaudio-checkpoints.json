@@ -1,0 +1,26 @@
+[
+  {
+    "name": "mmaudio_large_44k_v2.pth",
+    "url": "https://huggingface.co/hkchengrex/MMAudio/resolve/main/weights/mmaudio_large_44k_v2.pth",
+    "md5": "01ad4464f049b2d7efdaa4c1a59b8dfe",
+    "bytes": 4122474715,
+    "sha256": "a6bf693424fbd4ce0244fff8c412347714d5ac586e28dbeffadfa0f2b647af74",
+    "md5_verified": true
+  },
+  {
+    "name": "v1-44.pth",
+    "url": "https://github.com/hkchengrex/MMAudio/releases/download/v0.1/v1-44.pth",
+    "md5": "fab020275fa44c6589820ce025191600",
+    "bytes": 1221942998,
+    "sha256": "ab6cc15dc31947675f75c950c41f4dcfd0d6d1817555ac871f809ec388e4651a",
+    "md5_verified": true
+  },
+  {
+    "name": "synchformer_state_dict.pth",
+    "url": "https://github.com/hkchengrex/MMAudio/releases/download/v0.1/synchformer_state_dict.pth",
+    "md5": "5b2f5594b0730f70e41e549b7c94390c",
+    "bytes": 950058171,
+    "sha256": "8aff082f2df5c3bc52759db0c865c7ee772ae6400b860d1b7e90413f2defb67c",
+    "md5_verified": true
+  }
+]

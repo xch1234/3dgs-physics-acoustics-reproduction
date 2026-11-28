@@ -40,3 +40,18 @@ remediation_20261101/cache/
 remediation_20261101/remote/
 **/[0-9][0-9][0-9][0-9].png
 **/[0-9][0-9][0-9][0-9][0-9].png
+
+# SonoWorld runtime is restored from its release, not checked into Git.
+04_SonoWorld/.tools/
+04_SonoWorld/logs/
+04_SonoWorld/code/MoGe/
+04_SonoWorld/code/MMAudio/
+04_SonoWorld/app/vendor/
+04_SonoWorld/app/real_scenes_eval/
+04_SonoWorld/app/local-scenes/
+04_SonoWorld/app/HRIRs_FOA/
+04_SonoWorld/outputs/**/*.png
+04_SonoWorld/outputs/**/*.jpg
+04_SonoWorld/outputs/**/*.wav
+04_SonoWorld/evidence/*.webm
+*.whl

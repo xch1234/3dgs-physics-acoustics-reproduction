@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-11-28T09:56:55.594993+00:00",
+  "status": "local_alternative_built",
+  "official_six_stage_complete": false,
+  "input_sha256": "8d811b438b9a2a3bfe338bccf589f6c0be56d7a8d803515f86570a6616d57c6c",
+  "gaussian_count": 229476,
+  "scene_scale_factor": 0.4037731538231485,
+  "units": "Normalized scene units; not calibrated meters",
+  "valid_perspective_pixels": 918128,
+  "observed_panorama_fraction": 0.068267822265625,
+  "waterfall_panorama_pixels": 678,
+  "intrinsics": [
+    [
+      0.5566209554672241,
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.8135229349136353,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "spatial_stage": {
+    "backend": "point_cluster_omni",
+    "num_sources": 1,
+    "num_option_groups": 1,
+    "num_selected_sources": 1
+  },
+  "source_centroid_viewer": [
+    -3.08663272857666,
+    -1.1086949110031128,
+    -40.11993408203125
+  ],
+  "geometry_inference": {
+    "input_sha256": "8d811b438b9a2a3bfe338bccf589f6c0be56d7a8d803515f86570a6616d57c6c",
+    "cache_sha256": "f85d4ad34505b1d369aea2db1a169e1306cda4e14600d6978ee871f4ba0fed56",
+    "model": "Ruicheng/moge-2-vitl-normal",
+    "device": "cpu",
+    "precision": "float32",
+    "resolution_level": 9,
+    "moge_commit": "b942f00bdc2a2a23ebb474fbe034d487e6dcceec",
+    "elapsed_seconds": 61.54699999996228
+  },
+  "elapsed_seconds": 5.48399999999674,
+  "methods": {
+    "outpainting": "Not run; unseen areas remain absent",
+    "understanding": "Manual waterfall description",
+    "visual_scene": "MoGe visible-surface Gaussian initialization; no training or Marble",
+    "distant_background": "Original image pixels without inferred depth, shown as a separate 2D backdrop; no geometric reconstruction",
+    "segmentation": "Manual polygon projected to the observed panorama",
+    "audio_generation": "Previously executed official MMAudio CPU inference",
+    "spatial_config": "Official PointClusterOmniSpatializationStage run on the above local inputs",
+    "playback": "Browser HRTF default; not paper-identical Ambisonics"
+  },
+  "artifacts_sha256": {
+    "geometry/gaussian.ply": "9188e8aed8cd7c8e3f68ef2d2c9ff8ddd5b24fb3723fbfb83c59322bf69933b8",
+    "spatial/summary.json": "6b8694345fc3ee4d1271cdcf27c4f8982d4709a263d08e13ccf7b0634cc95136",
+    "segmentation/waterfall-pano.png": "1ea21e4f536b29e9497bf51c2ca24e7ccd4ae80899d328d341592a6fbac56650",
+    "audio/assets/waterfall-generated.wav": "651fbf2b811a0292c8cce206d385671396e770a7cde752f52412828a867769a0"
+  }
+}

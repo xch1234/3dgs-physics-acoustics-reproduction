@@ -1,0 +1,139 @@
+{
+  "asset_hashes": [
+    {
+      "path": "code/official_demo.html",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/choice.json",
+      "passed": true
+    },
+    {
+      "path": "app/HRIRs_FOA/FOA_W.wav",
+      "passed": true
+    },
+    {
+      "path": "app/HRIRs_FOA/FOA_X.wav",
+      "passed": true
+    },
+    {
+      "path": "app/HRIRs_FOA/FOA_Y.wav",
+      "passed": true
+    },
+    {
+      "path": "app/HRIRs_FOA/FOA_Z.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/3d/gaussian.compressed.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/0_fountain_0_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/1_trees_1_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/1_trees_4_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/1_trees_5_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/1_trees_7_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/2_car_0_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/2_car_1_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/3_trees_0_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/3_trees_2_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/3_trees_3_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/3_trees_6_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/4_road_0_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/audio/4_road_1_0.wav",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/00_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/02_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/05_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/06_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/08_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/09_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/10_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/11_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/13_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/14_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/17_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/19_points_down.ply",
+      "passed": true
+    },
+    {
+      "path": "app/real_scenes_eval/fountain-multi/render_cfg/20_points_down.ply",
+      "passed": true
+    }
+  ],
+  "all_assets_match": true,
+  "existing_launcher_passed": true,
+  "fresh_launcher_passed": true
+}
