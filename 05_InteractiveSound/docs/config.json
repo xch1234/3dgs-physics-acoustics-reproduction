@@ -1,0 +1,13 @@
+{
+  "tag": "light_pluck_compensated",
+  "dt": 1e-06,
+  "ramp": 0.12,
+  "hold": 0.02,
+  "after": 0.06,
+  "amplitude": 0.001,
+  "spacing": 0.0025,
+  "grid": 40,
+  "sample_dt": 0.001,
+  "batch": 100,
+  "max_steps": 0
+}

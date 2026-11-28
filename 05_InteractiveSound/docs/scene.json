@@ -1,0 +1,143 @@
+{
+  "object_id": "plastic_square_beam_120x40x40",
+  "source": "procedural 3D volume particles; not photo-trained 3DGS",
+  "dimensions_m": [
+    0.12,
+    0.04,
+    0.04
+  ],
+  "material": {
+    "E_Pa": 1400000000.0,
+    "density_kg_m3": 1070.0,
+    "poisson_ratio": 0.35
+  },
+  "total_mass_kg": 0.20544004440307617,
+  "axes": "x length, y pluck, z thickness",
+  "units": {
+    "length": "m",
+    "velocity": "m/s",
+    "time": "s",
+    "mass": "kg"
+  },
+  "coordinate_transform": {
+    "simulation_to_object_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "simulation_to_object_scale": 1.0,
+    "simulation_to_object_translation_m": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "velocity_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "velocity_scale": 1.0
+  },
+  "object_bounds_m": [
+    [
+      -0.06,
+      -0.02,
+      -0.02
+    ],
+    [
+      0.06,
+      0.02,
+      0.02
+    ]
+  ],
+  "fixed_region": "x=-0.06 face: all translations fixed",
+  "driven_region": "x=+0.06 face: uniform +y translation, released at release_time_s",
+  "release_time_s": 0.13999999999999999,
+  "release_step": 140000,
+  "release_state_timing": "after last controlled substep, before first free substep",
+  "reference_state": "zero-load, zero-gravity undeformed state",
+  "gravity_m_s2": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ramp_time_s": 0.12,
+  "hold_time_s": 0.02,
+  "amplitude_target_m": 0.001,
+  "video_start_time_s": 0.0,
+  "simulation_duration_s": 0.19999999999999998,
+  "particle_spacing_m": 0.0025,
+  "particle_grid_counts": [
+    49,
+    17,
+    17
+  ],
+  "mpm_grid_dx_m": 0.005,
+  "mpm_grid_count": 40,
+  "dt_s": 1e-06,
+  "sample_dt_s": 0.001,
+  "particle_count": 14161,
+  "elastic_wave_speed_m_s": 1449.1098073905994,
+  "elastic_CFL": 0.28982196147811984,
+  "solver": "PhysGaussian elastic stress/P2G/grid kernels plus local compensated G2P, native Warp CUDA",
+  "adaptations": [
+    "Pure-elastic local G2P fork: Kahan position and deformation-gradient increments avoid float32 accumulation locking",
+    "CUDA graph batches with an executed-substep counter",
+    "local smooth quintic displacement controller",
+    "grid clamp at root plus exact fixed-face particle projection",
+    "driven-face particle projection only before release",
+    "nodal trapezoidal volume weights",
+    "zero gravity for FEM-compatible unloaded reference"
+  ],
+  "limitations": [
+    "Finite MPM grid and boundary interpolation approximate the FEM clamped face; stability does not prove FEM/MPM frequency equivalence",
+    "Procedural 3D particles, not a photographed reconstructed object",
+    "No contact solver or audio computed in this experiment",
+    "Original WSL CUDA rendering environment unavailable: HCS_E_SERVICE_NOT_AVAILABLE"
+  ],
+  "environment": {
+    "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+    "warp": "0.10.1",
+    "numpy": "1.24.3",
+    "device": "cuda:0"
+  },
+  "source_hashes": {
+    "05_InteractiveSound\\run_pluck.py": "ab3a086f27d0ecd291b3e1776bac924aada3a2b5ebc416fb06cdf02adf01e23c",
+    "05_InteractiveSound\\pluck_kernels.py": "152efdf9fb1c4abc8d96d54baa43c88ab561dd5e2ba845cdb57579fba247d4ee",
+    "01_PhysGaussian\\code\\PhysGaussian\\mpm_solver_warp\\mpm_utils.py": "1e6258d9bc37ead5a32b0a1a8e8de08ead985000724e353b83e846cfc1f67336",
+    "01_PhysGaussian\\code\\PhysGaussian\\mpm_solver_warp\\mpm_solver_warp.py": "fc42981cf2f6c346ea2dec177c0897b6b39b0a5cb89eeb1f5229af6032cf9eb9"
+  },
+  "video": {
+    "first_frame_simulation_time_s": 0.0,
+    "last_frame_simulation_time_s": 0.19999999999999998,
+    "fps": 1000.0,
+    "frames": 201,
+    "container_duration_s": 0.201,
+    "frame_times_file": "frame_times.csv",
+    "note": "Uniform trace samples; no inference of unsampled high-frequency motion"
+  }
+}

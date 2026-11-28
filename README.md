@@ -1,5 +1,7 @@
 # 3DGS 物理与声音复现实验
 
+**2026-11-28 塑料方梁轻拨交接：**[接收与复跑说明](05_InteractiveSound/README.md) · [下载声学配套包和轻拨数据包](https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/tag/light-pluck-handoff-2026-11-28)。已导出 14161 个三维材料点的真实释放状态，释放位移约 1 mm；当前用于声音端映射联调，画面为程序梁诊断可视化。
+
 **2026-11-28 SonoWorld 更新：**[部分复现进展](04_SonoWorld/README.md) · [下载与运行](04_SonoWorld/docs/GITHUB.md) · [离线演示包](https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/tag/sonoworld-partial-2026-11-28)。包含三个本机生成音频候选、官方音频/空间配置阶段执行和 RTX 2050 预处理实测；完整六阶段尚未完成。
 
 PhysGaussian / Precomputed Acoustic Transfer (PAT) / NeuralSound，按三篇论文分目录。

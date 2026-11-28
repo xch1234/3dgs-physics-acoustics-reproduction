@@ -1,0 +1,47 @@
+{
+  "passed_release_checks": true,
+  "point_count": 14161,
+  "full_3d_particles": true,
+  "particle_ids_unique": true,
+  "all_arrays_finite": true,
+  "fixed_particle_count": 289,
+  "driven_particle_count": 289,
+  "actual_release_time_s": 0.13999999999999999,
+  "dt_s": 1e-06,
+  "reference_dt_s": 5e-07,
+  "executed_steps": 200000,
+  "reference_executed_steps": 400000,
+  "total_mass_kg": 0.2054399996995926,
+  "root_max_displacement_mm": 0.0,
+  "driven_mean_y_displacement_mm": 1.0000020265579224,
+  "release_max_speed_m_s": 2.8828377253375947e-05,
+  "release_displacement_min_mm": [
+    -0.1906752586364746,
+    0.0,
+    -0.029377639293670654
+  ],
+  "release_displacement_max_mm": [
+    0.19069761037826538,
+    1.0000020265579224,
+    0.029377639293670654
+  ],
+  "release_mass_weighted_relative_displacement_difference": 1.6557943069791434e-06,
+  "release_max_displacement_difference_mm": 1.4901161193847656e-05,
+  "release_max_velocity_difference_m_s": 3.4186850825790316e-05,
+  "release_max_F_difference": 3.427267074584961e-07,
+  "all_sampled_root_drift_mm": 0.0,
+  "all_sampled_min_det_F": 0.9947807192802429,
+  "all_sampled_max_det_F": 1.0051435232162476,
+  "postrelease_max_particle_difference_mm": 0.14104999718256295,
+  "postrelease_max_mean_tip_difference_mm": 0.138182716909796,
+  "interpretation": "Release-state time-step agreement only. Free-motion amplitude/phase and MPM/FEM frequency equivalence are not validated by this check.",
+  "precision_fix": "Local pure-elastic G2P fork: Kahan sums for positions and F + dt*(grad_v*F). Original upstream files unchanged.",
+  "rejected_outputs": [
+    "light_pluck",
+    "light_pluck_dt05us"
+  ],
+  "source_hashes": {
+    "F:\\System\\Desktop\\3DGS\\\u590d\u73b0\\05_InteractiveSound\\outputs\\light_pluck_compensated\\release.npz": "90b21c49949f790731ada6f8fbf4cf3d14df21ea7f08acade60e5a0a63d82b65",
+    "F:\\System\\Desktop\\3DGS\\\u590d\u73b0\\05_InteractiveSound\\outputs\\light_pluck_compensated_dt05us\\release.npz": "ebe3a5e8321d51539c1fe0a347749f28d61ea2e9d5694d59361c18f43e9696df"
+  }
+}

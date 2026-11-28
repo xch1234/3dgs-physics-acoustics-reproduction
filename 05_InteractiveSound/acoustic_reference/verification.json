@@ -1,0 +1,340 @@
+{
+  "passed": true,
+  "fem_arrays": {
+    "voxel": {
+      "shape": [
+        6,
+        6,
+        6
+      ],
+      "dtype": "int32",
+      "finite": true
+    },
+    "vertices_m": {
+      "shape": [
+        63,
+        3
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "K_N_per_m": {
+      "shape": [
+        189,
+        189
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "M_kg": {
+      "shape": [
+        189,
+        189
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "free_dofs": {
+      "shape": [
+        162
+      ],
+      "dtype": "int64",
+      "finite": true
+    },
+    "eigenvalues": {
+      "shape": [
+        12
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "frequencies_Hz": {
+      "shape": [
+        12
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "clamped_modes_mass_normalized": {
+      "shape": [
+        162,
+        12
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "free_body_eigenvalues": {
+      "shape": [
+        189
+      ],
+      "dtype": "float64",
+      "finite": true
+    }
+  },
+  "acoustic_arrays": {
+    "time_s": {
+      "shape": [
+        144000
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "pressure_bem_Pa": {
+      "shape": [
+        3,
+        144000
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "pressure_pat_Pa": {
+      "shape": [
+        3,
+        144000
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "modal_response": {
+      "shape": [
+        6,
+        144000
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "transfer_bem": {
+      "shape": [
+        3,
+        6
+      ],
+      "dtype": "complex128",
+      "finite": true
+    },
+    "transfer_pat": {
+      "shape": [
+        3,
+        6
+      ],
+      "dtype": "complex128",
+      "finite": true
+    },
+    "common_gain": {
+      "shape": [],
+      "dtype": "float64",
+      "finite": true
+    }
+  },
+  "surface_arrays": {
+    "vertices_m": {
+      "shape": [
+        231,
+        3
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "faces": {
+      "shape": [
+        448,
+        3
+      ],
+      "dtype": "int32",
+      "finite": true
+    },
+    "normals": {
+      "shape": [
+        448,
+        3
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "areas_m2": {
+      "shape": [
+        448
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "listeners_m": {
+      "shape": [
+        3,
+        3
+      ],
+      "dtype": "float64",
+      "finite": true
+    }
+  },
+  "phase_arrays": {
+    "pressure_bem": {
+      "shape": [
+        3,
+        144000
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "pressure_pat": {
+      "shape": [
+        3,
+        144000
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "modal_response": {
+      "shape": [
+        6,
+        144000
+      ],
+      "dtype": "float64",
+      "finite": true
+    },
+    "transfer_bem": {
+      "shape": [
+        3,
+        6
+      ],
+      "dtype": "complex128",
+      "finite": true
+    },
+    "transfer_pat": {
+      "shape": [
+        3,
+        6
+      ],
+      "dtype": "complex128",
+      "finite": true
+    },
+    "common_gain": {
+      "shape": [],
+      "dtype": "float64",
+      "finite": true
+    }
+  },
+  "dimensions_m": [
+    0.12,
+    0.039999999999999994,
+    0.039999999999999994
+  ],
+  "mass_kg": 0.20544000000000007,
+  "material": {
+    "E_Pa": 1400000000.0,
+    "density_kg_m3": 1070,
+    "poisson_ratio": 0.35
+  },
+  "fixed_boundary": "x-min face, all 3 translations",
+  "listeners_m": [
+    [
+      0.3,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.3,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.3
+    ]
+  ],
+  "frequencies_Hz": [
+    529.322546223367,
+    529.3225462233955,
+    1454.4156256407332,
+    2455.2353968577963,
+    2455.2353968578,
+    2457.9068609233323
+  ],
+  "mass_orthogonality_error": 2.4137779394811665e-15,
+  "eigen_residual": 1.2848859525705833e-14,
+  "known_impulse_node_index": 62,
+  "known_impulse_Ns": [
+    0,
+    0.001,
+    0
+  ],
+  "modal_trajectory_relative_error": 2.390260936816415e-17,
+  "FEM_basis_to_stored_BEM_boundary_checks": [
+    {
+      "mode": 1,
+      "relative_boundary_residual": 1.1664182443842008e-15,
+      "inferred_air_density_kg_m3": 1.225
+    },
+    {
+      "mode": 2,
+      "relative_boundary_residual": 1.2345266887555165e-15,
+      "inferred_air_density_kg_m3": 1.2250000000000003
+    },
+    {
+      "mode": 3,
+      "relative_boundary_residual": 1.0280203925124975e-15,
+      "inferred_air_density_kg_m3": 1.225
+    },
+    {
+      "mode": 4,
+      "relative_boundary_residual": 1.2184563493572099e-15,
+      "inferred_air_density_kg_m3": 1.225
+    },
+    {
+      "mode": 5,
+      "relative_boundary_residual": 1.2078496804151542e-15,
+      "inferred_air_density_kg_m3": 1.2250000000000003
+    },
+    {
+      "mode": 6,
+      "relative_boundary_residual": 8.814087217697311e-16,
+      "inferred_air_density_kg_m3": 1.225
+    }
+  ],
+  "stored_BEM_to_listener_transfer_errors": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "phase_resynthesis_relative_errors": {
+    "bem": 3.4349807028303017e-17,
+    "pat": 3.72913677185073e-17
+  },
+  "time_convention": "exp(+i omega t); outgoing exp(-i k r)",
+  "provenance": "run_phase_audio.py explicitly selects this FEM file; numerical boundary, trajectory and transfer checks also passed",
+  "files": {
+    "official_fem_result.npz": {
+      "source": "verification_20261101\\fresh_cpu_pipeline_retry\\fem\\official_fem_result.npz",
+      "bytes": 25775,
+      "sha256": "f7141768a69691e49707c7b5b4533e00cbcdd7506d2f3b59891d207ed9facd3a"
+    },
+    "pressure_audio_raw.npz": {
+      "source": "remediation_20261101\\pat_phase\\outputs\\pat_pipeline\\pressure_audio_raw.npz",
+      "bytes": 13649622,
+      "sha256": "b1806d34412cd821f2812856a541b00b18b7c595d52af23cc9071d8f27fbf0c5"
+    },
+    "surface_mesh.npz": {
+      "source": "remediation_20261101\\pat_phase\\outputs\\pat_pipeline\\surface_mesh.npz",
+      "bytes": 3343,
+      "sha256": "d901e57c45bdafca75d203e846e7e8199761d196e552ff9c74343bde5bb6033e"
+    },
+    "phase_preserving_raw.npz": {
+      "source": "remediation_20261101\\pat_phase\\outputs\\phase_preserving\\raw.npz",
+      "bytes": 12779858,
+      "sha256": "01098493df963c51e5f6efa00c6d4d188eed663d1836b164cd3dd83733a11e2e"
+    },
+    "phase_audio.py": {
+      "source": "02_PAT\\code\\phase_audio.py",
+      "bytes": 868,
+      "sha256": "b5725061cee621f6daaf38f79fcaf5d2981f1395b6caf9ca8dc683121a962d55"
+    },
+    "provenance_run_phase_audio.py": {
+      "source": "remediation_20261101\\run_phase_audio.py",
+      "bytes": 2900,
+      "sha256": "63e7b020ff6e601e4793a1c3e5c6b39834c9c6e37d99c2281ec2f2d9321b895d"
+    }
+  }
+}

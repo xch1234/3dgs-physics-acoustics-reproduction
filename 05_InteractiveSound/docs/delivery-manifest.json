@@ -1,0 +1,30 @@
+{
+  "repository": "xch1234/3dgs-physics-acoustics-reproduction",
+  "tag": "light-pluck-handoff-2026-11-28",
+  "assets": [
+    {
+      "name": "acoustic_reference.zip",
+      "size": 26145814,
+      "sha256": "cf5bd7a0eef1d210768fe2cbd215c90454568f7d979897c67fec2180a11269b8",
+      "download_url": "https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/download/light-pluck-handoff-2026-11-28/acoustic_reference.zip"
+    },
+    {
+      "name": "light_pluck.zip",
+      "size": 50356393,
+      "sha256": "43ee6d7eeadfbf7153af9ea377a1b7cca0d7e269a0ce4464d3ef41aff1d81a5c",
+      "download_url": "https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/download/light-pluck-handoff-2026-11-28/light_pluck.zip"
+    },
+    {
+      "name": "silent_slow_motion.mp4",
+      "size": 1235283,
+      "sha256": "6ecfcfd01f23b5e230c09c030fd7215a82dfbb8dd521dcd450e294702315f170",
+      "download_url": "https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/download/light-pluck-handoff-2026-11-28/silent_slow_motion.mp4"
+    },
+    {
+      "name": "overlay.png",
+      "size": 83025,
+      "sha256": "8ec2c260707f246046ab09e0d4caaea5138767f1e36f879f98935e42259512ab",
+      "download_url": "https://github.com/xch1234/3dgs-physics-acoustics-reproduction/releases/download/light-pluck-handoff-2026-11-28/overlay.png"
+    }
+  ]
+}

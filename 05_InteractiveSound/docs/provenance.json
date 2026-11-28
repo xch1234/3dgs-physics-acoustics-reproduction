@@ -1,0 +1,20 @@
+{
+  "upstream_physgaussian_commit": "8339ed6aa2cd5d50e1001a254a3d95aea678a956",
+  "working_directory": "F:\\System\\Desktop\\3DGS\\\u590d\u73b0",
+  "actual_main_command": "C:/Users/LENOVO/.cache/3dgs-physgaussian/python.exe -u 05_InteractiveSound/run_pluck.py --tag light_pluck_compensated --dt 1e-6 --ramp .12 --hold .02 --after .06 --sample-dt .001",
+  "actual_reference_command": "C:/Users/LENOVO/.cache/3dgs-physgaussian/python.exe -u 05_InteractiveSound/run_pluck.py --tag light_pluck_compensated_dt05us --dt 5e-7 --ramp .12 --hold .02 --after .06 --sample-dt .001",
+  "numeric_verification_command": ".conda/acoustics/python.exe 05_InteractiveSound/validate_release_pair.py",
+  "script_restore_instructions": "Restore 05_InteractiveSound scripts to the same directory in the full workspace. Restore warp_windows_compat.py to 01_PhysGaussian/code/. Use a new --tag when rerunning; completed results are protected.",
+  "numpy_export_transform": "x_object_m = x_simulation_m - [0.1,0.1,0.1]; release arrays already use object coordinates. Velocity unchanged.",
+  "source_kind": "procedural three-dimensional volume material points, not a photographed Gaussian scene",
+  "source_hashes": {
+    "pluck_kernels.py": "152efdf9fb1c4abc8d96d54baa43c88ab561dd5e2ba845cdb57579fba247d4ee",
+    "prepare_acoustic_reference.py": "57ff8f5b8141c496d4764156082f61a457db399de3d021f427981f5ddb5de3d5",
+    "render_and_package.py": "20ccbd078f08b1914da858ca58c602842cc4bb3c46f8db20c23cbc3b51937102",
+    "run_pluck.py": "ab3a086f27d0ecd291b3e1776bac924aada3a2b5ebc416fb06cdf02adf01e23c",
+    "validate_release_pair.py": "2fafcffa4e7723151e126cb0eeb7e31d477448650c3aa7d72ed1e9406f9acf6f",
+    "warp_windows_compat.py": "5bbe5e8d89d55b8ec3562e99e84268ff5cdfaa3a510e0fbfd2ca3da4ec050553"
+  },
+  "normal_video_command": "python 05_InteractiveSound/render_and_package.py --input 05_InteractiveSound/outputs/light_pluck_compensated --skip-package --skip-slow",
+  "slow_video_command": "python 05_InteractiveSound/render_and_package.py --input 05_InteractiveSound/outputs/light_pluck_compensated --reuse-silent --skip-package"
+}

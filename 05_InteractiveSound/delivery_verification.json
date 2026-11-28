@@ -1,0 +1,24 @@
+{
+  "acoustic_reference.zip": {
+    "bytes": 26145814,
+    "sha256": "cf5bd7a0eef1d210768fe2cbd215c90454568f7d979897c67fec2180a11269b8",
+    "zip_crc_verified": true,
+    "fem_modes_shape": [
+      162,
+      12
+    ],
+    "transfer_shape": [
+      3,
+      6
+    ]
+  },
+  "light_pluck.zip": {
+    "bytes": 50356393,
+    "sha256": "43ee6d7eeadfbf7153af9ea377a1b7cca0d7e269a0ce4464d3ef41aff1d81a5c",
+    "zip_crc_verified": true,
+    "particles": 14161,
+    "release_frame_zero_based": 140,
+    "frames": 201,
+    "all_manifest_hashes_match": true
+  }
+}
